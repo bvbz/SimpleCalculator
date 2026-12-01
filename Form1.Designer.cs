@@ -34,94 +34,112 @@
             txtSecond = new TextBox();
             btnAdd = new Button();
             btnSubtract = new Button();
+            btnMultiply = new Button();
+            btnDivide = new Button();
             lblResult = new Label();
             SuspendLayout();
-            // 
+            //
             // lblFirst
-            // 
+            //
             lblFirst.AutoSize = true;
-            lblFirst.Location = new Point(34, 40);
-            lblFirst.Margin = new Padding(5, 0, 5, 0);
+            lblFirst.Location = new Point(20, 20);
             lblFirst.Name = "lblFirst";
-            lblFirst.Size = new Size(134, 30);
+            lblFirst.Size = new Size(84, 15);
             lblFirst.TabIndex = 0;
             lblFirst.Text = "First number:";
-            // 
+            //
             // txtFirst
-            // 
-            txtFirst.Location = new Point(34, 80);
-            txtFirst.Margin = new Padding(5, 6, 5, 6);
+            //
+            txtFirst.Location = new Point(20, 40);
             txtFirst.Name = "txtFirst";
-            txtFirst.Size = new Size(220, 35);
+            txtFirst.Size = new Size(130, 23);
             txtFirst.TabIndex = 1;
-            // 
+            //
             // lblSecond
-            // 
+            //
             lblSecond.AutoSize = true;
-            lblSecond.Location = new Point(291, 40);
-            lblSecond.Margin = new Padding(5, 0, 5, 0);
+            lblSecond.Location = new Point(170, 20);
             lblSecond.Name = "lblSecond";
-            lblSecond.Size = new Size(164, 30);
+            lblSecond.Size = new Size(98, 15);
             lblSecond.TabIndex = 2;
             lblSecond.Text = "Second number:";
-            // 
+            //
             // txtSecond
-            // 
-            txtSecond.Location = new Point(291, 80);
-            txtSecond.Margin = new Padding(5, 6, 5, 6);
+            //
+            txtSecond.Location = new Point(170, 40);
             txtSecond.Name = "txtSecond";
-            txtSecond.Size = new Size(220, 35);
+            txtSecond.Size = new Size(130, 23);
             txtSecond.TabIndex = 3;
-            // 
+            //
             // btnAdd
-            // 
+            //
             btnAdd.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            btnAdd.Location = new Point(34, 160);
-            btnAdd.Margin = new Padding(5, 6, 5, 6);
+            btnAdd.Location = new Point(20, 80);
             btnAdd.Name = "btnAdd";
-            btnAdd.Size = new Size(223, 80);
+            btnAdd.Size = new Size(64, 40);
             btnAdd.TabIndex = 4;
             btnAdd.Text = "+";
             btnAdd.UseVisualStyleBackColor = true;
             btnAdd.Click += btnAdd_Click;
-            // 
+            //
             // btnSubtract
-            // 
+            //
             btnSubtract.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            btnSubtract.Location = new Point(291, 160);
-            btnSubtract.Margin = new Padding(5, 6, 5, 6);
+            btnSubtract.Location = new Point(92, 80);
             btnSubtract.Name = "btnSubtract";
-            btnSubtract.Size = new Size(223, 80);
+            btnSubtract.Size = new Size(64, 40);
             btnSubtract.TabIndex = 5;
             btnSubtract.Text = "−";
             btnSubtract.UseVisualStyleBackColor = true;
             btnSubtract.Click += btnSubtract_Click;
             // 
+            // btnMultiply
+            // 
+            btnMultiply.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            btnMultiply.Location = new Point(164, 80);
+            btnMultiply.Name = "btnMultiply";
+            btnMultiply.Size = new Size(64, 40);
+            btnMultiply.TabIndex = 6;
+            btnMultiply.Text = "×";
+            btnMultiply.UseVisualStyleBackColor = true;
+            btnMultiply.Click += btnMultiply_Click;
+            // 
+            // btnDivide
+            // 
+            btnDivide.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            btnDivide.Location = new Point(236, 80);
+            btnDivide.Name = "btnDivide";
+            btnDivide.Size = new Size(64, 40);
+            btnDivide.TabIndex = 7;
+            btnDivide.Text = "÷";
+            btnDivide.UseVisualStyleBackColor = true;
+            btnDivide.Click += btnDivide_Click;
+            //
             // lblResult
-            // 
+            //
             lblResult.Font = new Font("Segoe UI", 11F);
-            lblResult.Location = new Point(34, 270);
-            lblResult.Margin = new Padding(5, 0, 5, 0);
+            lblResult.Location = new Point(20, 135);
             lblResult.Name = "lblResult";
-            lblResult.Size = new Size(480, 90);
-            lblResult.TabIndex = 6;
+            lblResult.Size = new Size(280, 45);
+            lblResult.TabIndex = 8;
             lblResult.Text = "Result:";
-            // 
+            //
             // Form1
-            // 
+            //
             AcceptButton = btnAdd;
-            AutoScaleDimensions = new SizeF(12F, 30F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(960, 613);
+            ClientSize = new Size(320, 195);
             Controls.Add(lblFirst);
             Controls.Add(txtFirst);
             Controls.Add(lblSecond);
             Controls.Add(txtSecond);
             Controls.Add(btnAdd);
             Controls.Add(btnSubtract);
+            Controls.Add(btnMultiply);
+            Controls.Add(btnDivide);
             Controls.Add(lblResult);
             FormBorderStyle = FormBorderStyle.FixedSingle;
-            Margin = new Padding(5, 6, 5, 6);
             MaximizeBox = false;
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
@@ -138,6 +156,8 @@
         private TextBox txtSecond;
         private Button btnAdd;
         private Button btnSubtract;
+        private Button btnMultiply;
+        private Button btnDivide;
         private Label lblResult;
     }
 }
